@@ -1,0 +1,91 @@
+Module 2: Presentation
+1.	Cover letter 
+Dear Hiring Manager,
+I am writing to apply for the position in your company. I am currently learning Java, React.js, Spring MVC, and web development technologies. I am eager to improve my skills and gain practical experience in the IT industry.
+I am a quick learner, hardworking, and passionate about technology. I have worked on small projects during my learning journey and I am always ready to learn new things. I believe my dedication and enthusiasm make me a good fit for your team.
+I would appreciate the opportunity to contribute and grow in your organization. 
+Thank you for considering my application. I look forward to hearing from you.
+Sincerely,
+Prachi Gokak.
+
+2 .  Recommendation Letter/Letter of Appreciation
+To Whom It May Concern,
+I am pleased to recommend Prachi Gokak for her dedication, sincerity, and excellent learning attitude. She has shown strong interest in technology and continuously works hard to improve her skills in Java, React.js, and web development.
+During her learning and project work, she demonstrated responsibility, teamwork, and the ability to understand new concepts quickly. Her positive attitude and willingness to learn make her a valuable candidate for any academic or professional opportunity.
+I appreciate her efforts and commitment and wish her great success in her future career.
+Sincerely,
+Aman Yadav
+Full-stack Developer
+Reliance Industries Limited  
+
+2.	Experience Certificate/Employment verification letter
+This is to certify that Prachi Ramesh Gokak(NB-24-0013) was working as Associate Software Developer with our company Naapbooks Limited at Ahmedabad office during the period starting 09-04-2024 to 30-09-2025.
+ Throughout the tenure, Prachi exhibited unwavering dedication professionalism, and exceptional work ethic. She collaborated effectively with colleagues, demonstrating excellent interpersonal skills. She embraced challenges with adaptability and a positive attitude.
+We have no doubt that Prachi will continue to thrive in her future endeavors, and we extend our best wishes for all her professional pursuits .This certificate is issued at the employee's request and with her consent. For any further information or verification, please feel free to contact us.
+Authorized Signature
+Yaman sahuja
+CEO 
+30-09-2025
+ 5. Letter of interest (in a job)
+Dear Hiring Manager,
+I am writing to express my interest in working with your organization. I am enthusiastic about building my career in the IT field and would love the opportunity to contribute my skills and learn from your team.
+I am currently learning technologies such as Java, React.js, Spring MVC, and web development. I am hardworking, motivated, and always eager to improve my knowledge and practical skills.
+I believe that working in your organization would help me grow professionally and allow me to contribute positively to your projects and goals.
+Thank you for your time and consideration. I look forward to the opportunity to discuss my interest further.
+Sincerely,
+Prachi Gokak
+6. Follow-up letter (after the interview)
+Dear Hiring Manager,
+Thank you for taking the time to interview me for the position in your organization. I truly appreciate the opportunity to learn more about the role and your team.
+It was a pleasure discussing how my skills and interests align with the position. The interview increased my enthusiasm for joining your organization and contributing positively to your team.
+Thank you once again for your time and consideration. I look forward to hearing from you regarding the next steps.
+Sincerely,
+Prachi Gokak
+
+7. Acceptance letter (after receiving a job offer)
+Dear Hiring Manager,
+I am pleased to formally accept the job offer for the position of Front-End Developer at your organization. Thank you for giving me this opportunity.
+I am excited to join your team and contribute my skills and efforts to the organization. I appreciate the trust and confidence you have shown in me.
+I look forward to starting my journey with your company on 09-04-2024. Please let me know if there are any formalities or documents required before joining.
+Thank you once again for this opportunity.
+Sincerely,
+Prachi Gokak 
+
+8. Declination letter (after receiving a job offer)
+Dear Hiring Manager,
+Thank you very much for offering me the position of [Job Role] at your organization. I truly appreciate the time and effort taken during the interview and selection process.
+After careful consideration, I have decided to respectfully decline the offer at this time. This was not an easy decision, as I sincerely value the opportunity provided to me.
+I am grateful for your confidence in my abilities and I wish your organization continued success in the future.
+Thank you once again for your understanding.
+Sincerely,
+Prachi Gokak 
+
+9. Leave-of-absence request letter
+Dear Manager,
+I hope you are doing well. I am writing to formally request leave from work from 09-04-2025 to 15-05-2025 due to personal reason family matter.
+I will ensure that my pending work is completed before my leave period and I will coordinate with my team to avoid any inconvenience.
+Kindly consider my request and grant me leave for the mentioned period. I would be grateful for your understanding and support.
+Thank you.
+Sincerely,
+Prachi Gokak
+
+10. Resignation letter
+Dear [Manager Name],
+Please accept this letter as formal notice of my resignation from the position of Front-End Developer at Naapbooks Ltd . My last working day will be 30-09-2025.
+I am grateful for the opportunities, experience, and support I received during my time with the organization. Working with the team has helped me learn and grow professionally.
+I will complete my pending responsibilities and ensure a smooth handover before my departure.
+Thank you once again for your guidance and support. I wish the company continued success in the future.
+Sincerely,
+Prachi Gokak
+
+
+
+
+
+
+
+
+
+
+
+
